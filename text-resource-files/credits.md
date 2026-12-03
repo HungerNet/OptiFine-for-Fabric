@@ -11,7 +11,7 @@ None... if you like **OptiFine for Fabric** and want to see it grow, I encourage
 ## Links
 - **Website:** [optifineforfabric.com](https://optifineforfabric.com)
 - **Issues:** _(placeholder)_
-- **Discord:** [discord.gg/aNUYADauTJ](https://discord.gg/aNUYADauTJ)
+- **Discord:** [discord.gg/5vZmsWR8qg](https://discord.gg/5vZmsWR8qg)
 - **Patreon:** [patreon.com/c/iFamished](https://www.patreon.com/c/iFamished)
 
 ---
